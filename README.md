@@ -2,6 +2,10 @@
 
 # Laravel Rust Zapier
 
+[![Release](https://img.shields.io/github/v/release/jeffersongoncalves/laravel-rust-zapier?style=flat-square)](https://github.com/jeffersongoncalves/laravel-rust-zapier/releases)
+[![Tests](https://img.shields.io/github/actions/workflow/status/jeffersongoncalves/laravel-rust-zapier/tests.yml?branch=main&label=tests&style=flat-square)](https://github.com/jeffersongoncalves/laravel-rust-zapier/actions/workflows/tests.yml)
+[![License](https://img.shields.io/github/license/jeffersongoncalves/laravel-rust-zapier?style=flat-square)](LICENSE.md)
+
 [Zapier](https://zapier.com/) client for [Laravel for Rust](https://laravel.com/rust): send data to named Catch Hooks, and manage zaps, tasks and the profile through the API.
 
 Rust port of [jeffersongoncalves/laravel-zapier](https://github.com/jeffersongoncalves/laravel-zapier). Named hooks come from env (`ZAPIER_HOOKS`) instead of `config/zapier.php`; failures are `Err` with the HTTP status and body.
