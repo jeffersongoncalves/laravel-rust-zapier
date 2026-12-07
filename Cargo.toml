@@ -1,0 +1,16 @@
+[package]
+name = "laravel-rust-zapier"
+version = "0.1.0"
+edition = "2024"
+rust-version = "1.99"
+description = "Zapier client for Laravel for Rust: send data to named Catch Hooks and manage zaps, tasks and the profile through the API"
+license = "MIT"
+repository = "https://github.com/jeffersongoncalves/laravel-rust-zapier"
+keywords = ["laravel", "zapier", "webhooks", "automation", "api-client"]
+
+[dependencies]
+laravel-rust = { version = "0.2.0", default-features = false }
+serde_json = "1"
+
+[dev-dependencies]
+tokio = { version = "1", features = ["macros", "rt-multi-thread"] }
