@@ -16,7 +16,7 @@ Rust port of [jeffersongoncalves/laravel-zapier](https://github.com/jeffersongon
 
 ```toml
 [dependencies]
-laravel-rust-zapier = { git = "https://github.com/jeffersongoncalves/laravel-rust-zapier" }
+laravel-rust-zapier = "0.1"
 ```
 
 ```rust
