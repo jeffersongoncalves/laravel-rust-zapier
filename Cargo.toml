@@ -1,5 +1,5 @@
 [package]
-name = "laravel-rust-zapier"
+name = "jeffersongoncalves-laravel-rust-zapier"
 version = "0.1.0"
 edition = "2024"
 rust-version = "1.99"
@@ -7,6 +7,9 @@ description = "Zapier client for Laravel for Rust: send data to named Catch Hook
 license = "MIT"
 repository = "https://github.com/jeffersongoncalves/laravel-rust-zapier"
 keywords = ["laravel", "zapier", "webhooks", "automation", "api-client"]
+
+[lib]
+name = "laravel_rust_zapier"
 
 [dependencies]
 laravel-rust = { version = "0.2.0", default-features = false }
